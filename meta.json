@@ -1,0 +1,21 @@
+{
+  "num": 24,
+  "title": "AI Color Sorting Engine",
+  "concept": "HSV color segmentation",
+  "summary": "Sort objects into red/green/blue bins using color features.",
+  "kind": "vision_class",
+  "labels": [
+    "red",
+    "green",
+    "blue"
+  ],
+  "demo_map": {
+    "red": "RED bin",
+    "green": "GREEN bin",
+    "blue": "BLUE bin"
+  },
+  "range": [
+    1,
+    9
+  ]
+}
